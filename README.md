@@ -51,6 +51,21 @@ npm run dev
 
 Open the URL shown in the terminal to see the Pricing page. Change a token in `src/index.css`, save, and the app updates live.
 
+### Theme switching (light/dark)
+
+This project supports both light and dark themes using the same semantic/component tokens.
+
+- Click the **"Switch to Dark theme"** button in the top-right of the app to toggle themes.
+- Your choice is saved in `localStorage` under the key `theme`.
+- If no saved value exists, the app uses the OS preference (`prefers-color-scheme`).
+
+Manual switch options:
+
+- In browser devtools, set `data-theme="dark"` on the `<html>` element.
+- Set `data-theme="light"` to switch back.
+
+Theme token values are defined in `src/index.css` under `:root` (light) and `[data-theme="dark"]` (dark).
+
 ---
 
 ## Project structure
